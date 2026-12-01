@@ -6,7 +6,7 @@
 
 ```
 Nuvio-json/
-├── manifest.json          # provider 注册表（Nuvio 拉取仓库时读取）
+├── manifest.json          # scraper/provider 注册表（Nuvio 拉取仓库时读取）
 ├── providers/             # 21 个站点 JS
 │   ├── ikun.js
 │   ├── dytt.js
@@ -53,7 +53,6 @@ var TMDB_ACCESS_TOKEN = "";
 ## 命名说明
 
 - 仓库展示名：**星影 Nuvio 采集合集**
-- manifest 仓库 ID：`dirige-nuvio-lite`
 - 作者：`Dirige`
 
 ## 已知限制
